@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wedding questionnaire | Quinn of Events</title>
+  <meta name="description" content="Tell Quinn about your wedding and get a personalized coordination quote. Orange County, California.">
+  <link rel="canonical" href="https://quinnofevents.com/questionnaire/">
+  <meta property="og:title" content="Tell me about your wedding">
+  <meta property="og:description" content="Five short steps to a personalized quote from Quinn of Events.">
+  <meta property="og:url" content="https://quinnofevents.com/questionnaire/">
+  <meta property="og:image" content="https://quinnofevents.com/assets/img/portfolio/wedding-2.jpg">
+  <meta name="theme-color" content="#f6c9df">
+  <link rel="icon" href="../assets/logo/icon.svg" type="image/svg+xml">
+  <link rel="icon" href="../assets/logo/favicon.png" sizes="96x96" type="image/png">
+  <link rel="apple-touch-icon" href="../assets/logo/apple-touch-icon.png">
+  <link rel="stylesheet" href="../assets/css/style.css?v=1b5e6bec">
+  <link rel="stylesheet" href="questionnaire.css?v=8959443f">
+  <script src="../assets/js/site.js?v=817abab3" defer></script>
+  <script src="questionnaire.js?v=c5ab98bb" defer></script>
+</head>
+<body class="quote-page">
+  <header class="quote-top">
+    <a href="../"><img src="../assets/logo/wordmark.svg" alt="Quinn of Events, home" width="1747" height="282"></a>
+  </header>
+  <main class="quote">
+    <div class="welcome" id="welcome">
+      <img src="../assets/img/site/quinn-face.webp" width="96" height="96" alt="Quinn smiling">
+      <div>
+        <p class="hand">Congratulations!</p>
+        <h1>Tell me about your wedding</h1>
+        <p>Thank you for reaching out! Your answers help me understand your plans and send you an accurate, personalized quote. It’s perfectly fine if some details aren’t final yet, so just share what you have.</p>
+      </div>
+    </div>
+    <form id="quote-form" action="https://formspree.io/f/xgegprgl" method="POST">
+      <input type="hidden" name="_subject" value="Wedding questionnaire">
+      <input class="trap" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <ol class="progress" aria-label="Steps"><li><button type="button" data-go="1"><i aria-hidden="true"></i>You two</button></li><li><button type="button" data-go="2"><i aria-hidden="true"></i>Your day</button></li><li><button type="button" data-go="3"><i aria-hidden="true"></i>Vendors</button></li><li><button type="button" data-go="4"><i aria-hidden="true"></i>DIY</button></li><li><button type="button" data-go="5"><i aria-hidden="true"></i>Let’s talk</button></li></ol>
+
+    <fieldset class="step" data-step="1">
+      <legend class="sr-only">Step 1 of 5: About you two</legend>
+      <h2 tabindex="-1">About you two</h2>
+      <p class="intro">First things first: who’s getting married?</p>
+      <div class="pair"><div class="field"><label for="q-name">Your first and last name</label><input id="q-name" name="Name" type="text" autocomplete="name" required></div><div class="field"><label for="q-partner">Your fiancé(e)’s first and last name</label><input id="q-partner" name="Fiancé(e)" type="text"></div></div>
+      <div class="pair"><div class="field"><label for="q-phone">Phone number</label><input id="q-phone" name="Phone" type="tel" autocomplete="tel" required></div><div class="field"><label for="q-email">Email</label><input id="q-email" name="email" type="email" autocomplete="email" required></div></div>
+      <div class="pair"><div class="field"><label for="q-date">Wedding date</label><small id="q-date-h">Leave it blank if you haven’t picked one.</small><input id="q-date" name="Wedding date" type="date" aria-describedby="q-date-h"></div><div class="field"><label for="q-guests">Estimated guest count</label><small id="q-guests-h">A rough number is fine.</small><input id="q-guests" name="Estimated guest count" type="number" aria-describedby="q-guests-h" min="1" inputmode="numeric"></div></div>
+    </fieldset>
+
+    <fieldset class="step" data-step="2">
+      <legend class="sr-only">Step 2 of 5: What can I coordinate for you?</legend>
+      <h2 tabindex="-1">What can I coordinate for you?</h2>
+      <p class="intro">Tap Yes or No for each part of the day.</p>
+      <section class="event">
+        <h3>Tea ceremony</h3>
+        <fieldset class="yn"><legend>Would you like me to coordinate this?</legend>
+          <label><input type="radio" name="Tea ceremony: coordination" value="Yes"><span>Yes</span></label>
+          <label><input type="radio" name="Tea ceremony: coordination" value="No"><span>No</span></label>
+        </fieldset>
+        <div class="reveal" data-when="Tea ceremony: coordination=Yes">
+          <div class="field"><label for="tea-place">Location or address</label><input id="tea-place" name="Tea ceremony: location or address" type="text"></div>
+          <div class="pair"><div class="field"><label for="tea-start">Estimated start time</label><input id="tea-start" name="Tea ceremony: estimated start time" type="time"></div></div>
+        </div>
+      </section>
+      <section class="event">
+        <h3>Getting ready</h3>
+        <fieldset class="yn"><legend>Would you like me to coordinate this?</legend>
+          <label><input type="radio" name="Getting ready: coordination" value="Yes"><span>Yes</span></label>
+          <label><input type="radio" name="Getting ready: coordination" value="No"><span>No</span></label>
+        </fieldset>
+        <div class="reveal" data-when="Getting ready: coordination=Yes">
+          <div class="field"><label for="ready-place">Location or address</label><input id="ready-place" name="Getting ready: location or address" type="text"></div>
+          <div class="pair"><div class="field"><label for="ready-start">Estimated start time</label><input id="ready-start" name="Getting ready: estimated start time" type="time"></div></div>
+        </div>
+      </section>
+      <section class="event">
+        <h3>Western wedding ceremony</h3>
+        <fieldset class="yn"><legend>Would you like me to coordinate this?</legend>
+          <label><input type="radio" name="Western wedding ceremony: coordination" value="Yes"><span>Yes</span></label>
+          <label><input type="radio" name="Western wedding ceremony: coordination" value="No"><span>No</span></label>
+        </fieldset>
+        <div class="reveal" data-when="Western wedding ceremony: coordination=Yes">
+          <div class="field"><label for="western-place">Venue name and address</label><input id="western-place" name="Western wedding ceremony: venue name and address" type="text"></div>
+          <div class="pair"><div class="field"><label for="western-start">Estimated start time</label><input id="western-start" name="Western wedding ceremony: estimated start time" type="time"></div></div>
+        </div>
+      </section>
+      <section class="event">
+        <h3>Wedding reception</h3>
+        <fieldset class="yn"><legend>Would you like me to coordinate this?</legend>
+          <label><input type="radio" name="Wedding reception: coordination" value="Yes"><span>Yes</span></label>
+          <label><input type="radio" name="Wedding reception: coordination" value="No"><span>No</span></label>
+        </fieldset>
+        <div class="reveal" data-when="Wedding reception: coordination=Yes">
+          <div class="field"><label for="reception-place">Venue name and address</label><input id="reception-place" name="Wedding reception: venue name and address" type="text"></div>
+          <div class="pair"><div class="field"><label for="reception-start">Estimated start time</label><input id="reception-start" name="Wedding reception: estimated start time" type="time"></div><div class="field"><label for="reception-end">Estimated end time</label><input id="reception-end" name="Wedding reception: estimated end time" type="time"></div></div>
+        </div>
+      </section>
+    </fieldset>
+
+    <fieldset class="step" data-step="3">
+      <legend class="sr-only">Step 3 of 5: Your wedding vendors</legend>
+      <h2 tabindex="-1">Your wedding vendors</h2>
+      <div class="field"><label for="q-vendors">About how many vendors will you have in total?</label><input id="q-vendors" name="Estimated number of vendors" type="number" min="0" inputmode="numeric"></div>
+      <fieldset class="chips"><legend>Which ones have you booked, or plan to book?</legend>
+        <label><input type="checkbox" name="Vendors" value="MC"><span>MC</span></label><label><input type="checkbox" name="Vendors" value="DJ"><span>DJ</span></label><label><input type="checkbox" name="Vendors" value="Photographer"><span>Photographer</span></label><label><input type="checkbox" name="Vendors" value="Videographer"><span>Videographer</span></label><label><input type="checkbox" name="Vendors" value="Florist"><span>Florist</span></label><label><input type="checkbox" name="Vendors" value="Decorator"><span>Decorator</span></label><label><input type="checkbox" name="Vendors" value="Makeup artist"><span>Makeup artist</span></label><label><input type="checkbox" name="Vendors" value="Hairstylist"><span>Hairstylist</span></label><label><input type="checkbox" name="Vendors" value="Caterer"><span>Caterer</span></label><label><input type="checkbox" name="Vendors" value="Cake artist"><span>Cake artist</span></label><label><input type="checkbox" name="Vendors" value="Photobooth"><span>Photobooth</span></label><label><input type="checkbox" name="Vendors" value="Live band"><span>Live band</span></label><label><input type="checkbox" name="Vendors" value="Entertainment"><span>Entertainment</span></label>
+      </fieldset>
+      <div class="field"><label for="q-vendor-notes">Anyone else, or any names to share?</label><small id="q-vendor-notes-h">For example, your photographer’s name, or who’s already booked.</small><textarea id="q-vendor-notes" name="Vendor details" rows="4" aria-describedby="q-vendor-notes-h"></textarea></div>
+    </fieldset>
+
+    <fieldset class="step" data-step="4">
+      <legend class="sr-only">Step 4 of 5: DIY décor and setup</legend>
+      <h2 tabindex="-1">DIY décor and setup</h2>
+      <p class="intro">Think centerpieces, signage, favors, ceremony décor, table numbers, seating charts, floral arrangements, welcome tables, dessert displays, or anything else made or assembled by you, your family or friends.</p>
+      <fieldset class="yn"><legend>Will your wedding include any DIY?</legend>
+          <label><input type="radio" name="DIY elements" value="Yes"><span>Yes</span></label>
+          <label><input type="radio" name="DIY elements" value="No"><span>No</span></label>
+        </fieldset>
+      <div class="reveal" data-when="DIY elements=Yes"><div class="field"><label for="q-diy">What are you planning to make or bring?</label><textarea id="q-diy" name="DIY plans" rows="4"></textarea></div></div>
+      <fieldset class="levels"><legend>About how much DIY setup will there be?</legend>
+        <label><input type="radio" name="DIY setup" value="None"><span><b>None</b>All décor setup and breakdown will be handled by professional vendors.</span></label><label><input type="radio" name="DIY setup" value="Minimal DIY"><span><b>Minimal DIY</b>A few simple items that only need to be placed, such as guest books, framed signs, favors or table numbers.</span></label><label><input type="radio" name="DIY setup" value="Moderate DIY"><span><b>Moderate DIY</b>Several décor items that need assembly or arranging, such as centerpieces, welcome-table décor, signage, candles or dessert-table items.</span></label><label><input type="radio" name="DIY setup" value="Heavy DIY"><span><b>Heavy DIY</b>You’re providing or creating a substantial portion of the décor, and it needs extensive assembly, installation, styling or breakdown.</span></label>
+      </fieldset>
+    </fieldset>
+
+    <fieldset class="step" data-step="5">
+      <legend class="sr-only">Step 5 of 5: Your free consultation</legend>
+      <h2 tabindex="-1">Your free consultation</h2>
+      <p class="intro">I’d love to hear about your vision, talk through what you need, and walk you through my services. It’s a 30-minute video call, and it’s on me.</p>
+      <fieldset class="yn"><legend>Would you like a 30-minute virtual consultation?</legend>
+          <label><input type="radio" name="Consultation" value="Yes"><span>Yes</span></label>
+          <label><input type="radio" name="Consultation" value="No"><span>No</span></label>
+        </fieldset>
+      <div class="reveal" data-when="Consultation=Yes"><div class="field"><label for="q-times">When works best for you?</label><small id="q-times-h">Share two or three dates and times.</small><textarea id="q-times" name="Preferred consultation times" rows="4" aria-describedby="q-times-h"></textarea></div></div>
+      <div class="field"><label for="q-else">Anything else you’d like me to know?</label><textarea id="q-else" name="Anything else" rows="4"></textarea></div>
+    </fieldset>
+
+      <p class="form-status" id="quote-status" role="status"></p>
+      <div class="controls">
+        <button class="button back" type="button" id="back" hidden>Back</button>
+        <button class="button" type="button" id="next" hidden>Next</button>
+        <button class="button" type="submit" id="send">Send to Quinn</button>
+      </div>
+      <p class="saved" id="saved" hidden>Your answers are saved on this device until you send them. <button type="button" id="reset">Start over</button></p>
+    </form>
+    <section class="thanks" id="thanks" hidden>
+      <p class="hand">Thank you!</p>
+      <h2 tabindex="-1">I’ve got everything I need</h2>
+      <p>I’ll read through your answers and get back to you about your quote. I look forward to learning more about your special day and helping bring your vision to life!</p>
+      <p id="copy-sent" hidden>I’ve sent a thank-you note to your email too. If you don’t see it, check your spam folder.</p>
+      <p class="links"><a href="../card/">Save my contact</a><a href="../testimonials.html">Read kind words from my couples</a></p>
+    </section>
+  </main>
+</body>
+</html>

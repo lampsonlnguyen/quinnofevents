@@ -11,9 +11,9 @@ stamp() { # stamp <file on disk> <link as written in the page> <pages...>
 }
 for file in assets/css/style.css assets/js/site.js; do
   stamp "$file" "$file" ./*.html
-  stamp "$file" "../$file" card/index.html quote/index.html
+  stamp "$file" "../$file" card/index.html questionnaire/index.html
 done
 stamp card/card.css card.css card/index.html
 stamp card/card.js card.js card/index.html
-stamp quote/quote.css quote.css quote/index.html
-stamp quote/quote.js quote.js quote/index.html
+stamp questionnaire/questionnaire.css questionnaire.css questionnaire/index.html
+stamp questionnaire/questionnaire.js questionnaire.js questionnaire/index.html

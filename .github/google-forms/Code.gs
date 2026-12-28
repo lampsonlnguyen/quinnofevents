@@ -41,7 +41,7 @@ const THANK_YOU = {
     lines: [
       'Hi {name},',
       'Thank you for reaching out! I got your message, and I’ll check your date and get back to you.',
-      'If you’d like to tell me more about your wedding, you can fill in my questionnaire: ' + SETTINGS.website + '/quote',
+      'If you’d like to tell me more about your wedding, you can fill in my questionnaire: ' + SETTINGS.website + '/questionnaire',
     ],
   },
 };
