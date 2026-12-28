@@ -196,6 +196,25 @@ a:hover { color: var(--ink); }
 .about li { padding-block: 8px; }
 .about-me li { display: flex; gap: 12px; }
 .about-me li::before { content: ""; flex: none; width: 24px; height: 17px; margin-top: 5px; background: url("../logo/crown.svg") center / contain no-repeat; }
+.about > .career { grid-column: 1 / -1; display: block; margin-top: 24px; }
+.career h2 { margin-bottom: 12px; }
+.about .jobs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px 48px; margin: 36px 0 0; padding: 0; list-style: none; }
+.about .jobs li { position: relative; padding: 28px 0 0; border-top: 2px solid var(--pink-mid); }
+.jobs li::before { content: ""; position: absolute; left: 0; top: -9px; width: 16px; height: 16px; border-radius: 50%; background: var(--pink-mid); box-shadow: 0 0 0 6px #fff; }
+.about .jobs h3 { margin: 4px 0; }
+.jobs .when { font-size: 16px; color: var(--pink-dark); }
+.jobs .where { color: var(--ink); font-weight: 600; margin-bottom: 12px; }
+.proof { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px 48px; margin-top: 44px; padding: 28px 32px; background: var(--pink-pale); border-radius: 12px; }
+.about .proof h3 { margin: 0 0 8px; }
+.proof p + p { margin-top: 6px; }
+@media (max-width: 860px) {
+  .about .jobs, .proof { grid-template-columns: 1fr; }
+  .about .jobs { gap: 0; margin-top: 28px; }
+  .about .jobs li { border-top: 0; border-left: 2px solid var(--pink-mid); margin-left: 8px; padding: 0 0 32px 24px; }
+  .about .jobs li:last-child { padding-bottom: 0; }
+  .jobs li::before { left: -9px; top: 5px; }
+  .proof { padding: 24px; }
+}
 .portraits { position: relative; padding: 24px 0 110px; }
 .portrait { position: relative; width: 74%; transform: rotate(-2.5deg); }
 .portrait img { aspect-ratio: 900 / 954; }
