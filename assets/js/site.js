@@ -2,6 +2,18 @@
   var calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var $ = function (selector) { return document.querySelector(selector); };
 
+  /* Years of experience, counted from the month in data-since (year-month), so it never goes out of date:
+     "nearly seven", then "seven", then "more than seven" */
+  document.querySelectorAll('[data-since]').forEach(function (el) {
+    var since = el.dataset.since.split('-'), now = new Date();
+    var months = (now.getFullYear() - since[0]) * 12 + now.getMonth() + 1 - since[1];
+    var years = Math.floor(months / 12), extra = months % 12;
+    if (!(years > 0)) return;
+    var words = ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten'];
+    var word = function (n) { return words[n] || String(n); };
+    el.textContent = extra > 8 ? 'nearly ' + word(years + 1) : (extra ? 'more than ' : '') + word(years);
+  });
+
   /* A burst of pink petals: when you tap the crown, and when a message is sent */
   function petals(x, y) {
     if (calm || !document.body.animate) return;
