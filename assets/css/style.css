@@ -220,6 +220,7 @@ a:hover { color: var(--ink); }
 .portraits { position: relative; padding: 24px 0 110px; }
 .portrait { position: relative; width: 74%; transform: rotate(-2.5deg); }
 .portrait img { aspect-ratio: 900 / 954; }
+.portrait a { display: block; color: inherit; text-decoration: none; }
 .candid { position: absolute; right: 0; bottom: 0; width: 44%; transform: rotate(4deg); }
 .crown { position: absolute; z-index: 1; left: -34px; top: -40px; border: 0; background: none; padding: 10px; cursor: pointer; transform: rotate(-20deg); transition: transform .25s; }
 .crown:hover { transform: rotate(-8deg) scale(1.12); }
