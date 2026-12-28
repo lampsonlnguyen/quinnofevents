@@ -14,7 +14,7 @@
     el.textContent = extra > 8 ? 'nearly ' + word(years + 1) : (extra ? 'more than ' : '') + word(years);
   });
 
-  /* A burst of pink petals: when you tap the crown, and when a message is sent */
+  /* A burst of pink petals when a message is sent */
   function petals(x, y) {
     if (calm || !document.body.animate) return;
     var colors = ['#eda3ca', '#f7cbe1', '#cf6a9f', '#fbe3ef'];
@@ -92,9 +92,6 @@
     });
     viewer.addEventListener('click', function (event) { if (event.target === viewer) viewer.close(); });
   }
-
-  var crown = $('.crown');
-  if (crown) crown.addEventListener('click', function () { petalsFrom(crown); });
 
   /* Menu and chat bubble close after a link in them is tapped */
   ['.menu', '.chat'].forEach(function (name) {
