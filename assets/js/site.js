@@ -137,8 +137,8 @@
 
   /* Forms go to the Google script in Quinn's account, which saves the lead, emails Quinn and thanks
      the couple. If it's not set up, slow or down, the form goes to Formspree, so nothing gets lost.
-     Paste the web app address (it ends in /exec) here to turn it on. */
-  var GOOGLE_SCRIPT = '';
+     This is the script's web app address. Leave it empty to use Formspree only. */
+  var GOOGLE_SCRIPT = 'https://script.google.com/macros/s/AKfycbxp2WuJnakrOZwk2nZGnT7JomnwVrEsFLAXfWD-UqRzbDbzUnPQooTlnFbNEbCXSie0/exec';
   var sendId;
   window.quinnSend = function (kind, data, formspree) {
     function backup() {
