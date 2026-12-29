@@ -1,134 +1,146 @@
-# Hi, I’m Quynh Pham 👩🏻‍🎓 
-(or you can call me Quinn)
-- 👀 I live for traveling, hiking, and movies 
-- 🤟 I am enthusiastic about working in the industry of hospitality.
-- 🧑‍🏫 I am a teacher at heart. 
-- 🕴️ I enjoy set up events and see the joy of my clients when their events launched successfully 
+<div align="center">
+  <a href="https://quinnofevents.com/">
+    <img src="assets/logo/wordmark.svg" alt="Quinn of Events" width="440">
+  </a>
 
-📱 949-247-1973
+  <h1>Hi, I'm Quinn Pham!</h1>
 
-📧 qphamevents@gmail.com
+  **Wedding & Event Coordinator · Founder of Quinn of Events · Orange County, California**
 
-🖥️ [LinkedIn](https://www.linkedin.com/in/qphamevents/)
+  *You walk in. I'll take care of everything behind you.*
 
-🖥️ [My Website](http://quinnofevents.com/)
+  [Website](https://quinnofevents.com/) · [Wedding Questionnaire](https://quinnofevents.com/questionnaire/) · [Client Reviews](https://quinnofevents.com/testimonials.html) · [Digital Business Card](https://quinnofevents.com/card/)
+</div>
 
-# EXPERIENCES:	
+## About me
 
-### Wedding Coordinator - Freelancing 
-#### 06/2021-Present
-* Business owner of Quinn of Events
-* Planned and executed weddings from start to finish, meeting client's vision and budget.
-* Coordinated with vendors for seamless event execution.
-* Managed logistics, contracts, and timelines.
-* Provided exceptional customer service and communication.
-* Orchestrated wedding day activities and handled emergencies.
-* Juggled multiple weddings with strong organizational skills.
-* Stayed updated on industry trends and best practices.
-* Received positive feedback and referrals.
+I'm Quynh Pham, also known as Quinn, a hospitality professional and wedding and event coordinator based in Orange County, California. I'm the founder of **Quinn of Events**, where I help couples and their families enjoy their celebrations while I take care of the details behind the scenes.
 
-### Senior Event Specialist - Orange County United Way
-#### 03/2023-Present
-* Recruit, train, and manage volunteers for events and programs.
-* Coordinate volunteer schedules and assignments.
-* Collaborate with teams to plan and execute events.
-* Manage event logistics and volunteer coordination.
-* Provide support and guidance to volunteers during events.
-* Evaluate event outcomes and volunteer performance.
-* Serve as a liaison between volunteers and staff.
-* Promote volunteer opportunities and events.  
-* Provide help to the needy in Orange County
+I've worked in the wedding and event industry since 2020. My background combines hospitality management, event logistics, corporate volunteer engagement, and client service. I'm fluent in English and Vietnamese, a teacher at heart, and a lover of travel, hiking, and movies.
 
-### Student Assistant - Fullerton College 
-#### 05/2016-12/2017
-* Answering phone calls and emails about academic, tuition fee, or applications’ inquiries
-* Reviewing students’ applications
-* Assisting students with questions and concerns on campus
- 
-### Course Assistant - Orange Coast College
-#### 04/2018-05/2019
-* Assisting professors with sound and visual aids in large lecture halls
-* Taking and recording attendance
-* Assisting students with arising problems during class hours
+## Quinn of Events
 
-### School Administrator - Santa Ana Beauty College 
-#### 08/2019-08/2020
-* Monitoring students’ attendance
-* Preparing all class’ schedules and guest speakers’ schedules
-* Supervising students’ progress and enhancing students’ outcome
+I provide personalized wedding and event coordination, with services tailored to each client's vision, venue, and needs.
 
-### Event Planning Staff - Samira Weddings and Events
-#### 02/2020 - 02/2023
-* Setting up, decorating, and striking events
-* Working with various venues and settings
+| Service | What I help with |
+| --- | --- |
+| Month-of coordination | Timeline development, vendor communication, rehearsal, and wedding-day execution |
+| Day-of coordination | Vendor arrivals, setup, wedding party and guest coordination, timeline management, and breakdown |
+| Event planning | Planning and coordination for weddings, private celebrations, and corporate events |
+| Vietnamese tea ceremonies | Coordination of traditional ceremonies alongside other wedding-day festivities |
 
-### Office Assistant - Coast Concierge Service Inc, 
-#### 06/2021-01/2022
-* Compose proposals and contract agreements
-* Consistently update and organize event files
-* Set-up and breakdown of events
-* Develop social media messages and news blasts
-* Assist with day-to-day administrative office tasks (i.e. phone calls, emails, schedule coordination, notes, pictures, research, data entry, etc.
-# EDUCATION	
+Planning your wedding? [Complete my wedding questionnaire](https://quinnofevents.com/questionnaire/) for a personalized quote or [check your date](https://quinnofevents.com/#contact).
 
-### English Literature at Open University                 
-##### 11/2013-12/2015 - (Ho Chi Minh City, Vietnam)
+## Professional experience
 
-### Associate in Liberal Arts at Orange Coast College     
-##### 01/2018- 05/2019         
+### Founder & Wedding Coordinator — Quinn of Events
+**June 2021 – Present**
 
-### Bachelor’s in Hospitality at Cal Poly Pomona
-##### 08/2020-12/2022    
+- Coordinate weddings and events with couples, venues, vendors, and families.
+- Develop detailed timelines, manage logistics, and lead rehearsals.
+- Oversee event setup, guest flow, vendor coordination, and on-site execution.
+- Resolve unexpected challenges discreetly and provide attentive client service throughout the planning process.
 
-### IELTS Certificate 8.0                 
-##### 08/201 - British Council
+### Senior Special Event Specialist — Orange County United Way
+**March 2023 – Present**
 
-# SOFT SKILLS	
+- Plan corporate volunteer engagement events and community impact activities.
+- Coordinate event budgets, logistics, venues, vendors, and volunteers.
+- Collaborate with internal teams, corporate partners, and community organizations.
+- Previously served as Engagement Coordinator, supporting work that led to a 25% increase in returning clients.
 
-* Coordinates Tasks              
-* Communicate Effectively                           
-* Handles Details                 
-* Appreciate and apply feedback   
-* Accepts Responsibility        
-* Understand feelings                 
+### Event Specialist — Samira Weddings & Events
+**2020 – 2022**
 
-# SKILLS	
-•	Microsoft Words, Excel, PowerPoint
-•	Gmail, Outlook
-•	Office Inventory
-•	Academic Information Research
-•	Plans and Activities Creation
-•	English and Vietnamese Fluency
+- Managed guest services, catering, and vendor coordination for more than 10 events per month.
+- Supported events with budgets ranging from $5,000 to $100,000.
+- Assisted with event setup, décor, logistics, and breakdown across various venues.
 
-# VOLUNTEER EXPERIENCES
-### Nike 10K marathon in Los Angeles (04/22/2018)
-- Organizing rewards for participants
-- Classifying rewards
-- Handing water and rewards to thousands of finishers
+### Office Manager & Event Planner Assistant — Coast Concierge Services, Inc.
+**June 2021 – January 2022**
 
-### Orange County Women’s Chorus Concert (06/03/2018)
-- Prepping meals in the kitchen
-- Ushering guests to the auditorium
-- Serving guests with food and beverage in the banquet
+- Prepared proposals, contracts, and event documentation.
+- Coordinated venue inspections, schedules, and administrative operations.
+- Supervised event staff and supported events with more than 400 guests.
 
-### Bon Appetaste Fundraising Event (08/26/2018)
-- Helping chef to prepare the signature dish
-- Serving guests at the counter
+### Earlier experience
 
-### Pathway of Hope Dance Concert (02/07/2019)
-- Directing guests to the check-in table
-- Handing out brochures
-- Cleaning up the reception room
+| Role | Organization | Dates |
+| --- | --- | --- |
+| School Administrator | Santa Ana Beauty College | August 2019 – August 2020 |
+| Course Assistant | Orange Coast College | April 2018 – May 2019 |
+| Student Assistant | Fullerton College | May 2016 – December 2017 |
 
-### OC Marathon (05/02/2019)
-- Organizing and classifying T-shirts for participants
-- Preparing Mail-Back orders for pick-up
-- Setting check-in tables 
+## Education & professional development
 
-### Red Shoes and Brew (08/04/2019)
-- Assisting with setting up vendors’ tents and tables
-- Directing guests to the game station and different vendors
+- **Bachelor of Science in Hospitality Management, summa cum laude** — The Collins College of Hospitality Management, Cal Poly Pomona (2022)
+- **Associate in Liberal Arts** — Orange Coast College (2019)
+- **English Literature studies** — Open University, Ho Chi Minh City, Vietnam (2013–2015)
+- [Wedding Planning Certificate](WeddingPlanningCertification.pdf)
+- [ServSafe Food Manager Certificate](ServsafeFoodManagerCertificate.pdf)
+- IELTS score: 8.0
 
-### Orange County International Street Fair (08/31/2019)
-- Providing directions and answers to patrons’ inquiries
-- Cooperating with the fair securities on arising issues at the fair
+[View my résumé](Quinn_Pham_Resume.pdf).
+
+Professional memberships: Professional Convention Management Association (PCMA) and Meeting Professionals International (MPI).
+
+## Skills
+
+- Wedding and event coordination, timeline development, vendor management, and event logistics
+- Volunteer engagement, corporate partnerships, and guest services
+- Budget management, proposals, contracts, and administrative organization
+- Microsoft Word, Excel, PowerPoint, Gmail, and Outlook
+- Client communication, attention to detail, teamwork, and problem-solving
+- Fluent in English and Vietnamese
+
+## Community & volunteer experience
+
+I have also volunteered at community events and fundraisers, including the Nike 10K in Los Angeles, Orange County Women's Chorus Concert, Bon Appetaste Fundraising Event, Pathway of Hope Dance Concert, OC Marathon, Red Shoes and Brew, and Orange County International Street Fair.
+
+## About this repository
+
+This repository contains the official Quinn of Events website, a responsive static site built with HTML, CSS, and vanilla JavaScript and hosted on GitHub Pages under the custom domain [quinnofevents.com](https://quinnofevents.com/).
+
+### Website structure
+
+| Path | Purpose |
+| --- | --- |
+| `index.html` | Homepage, services, portfolio, testimonials, biography, and inquiries |
+| `testimonials.html` | Full client reviews and thank-you notes |
+| `questionnaire/` | Five-step wedding inquiry questionnaire |
+| `card/` | Digital business card, QR code, and downloadable contact card |
+| `assets/css/` | Shared website styles |
+| `assets/js/` | Shared site interactions and form submission logic |
+| `assets/img/` | Event photography and other images |
+| `assets/logo/` | Quinn of Events branding and icons |
+| `assets/fonts/` | Local web fonts |
+| `CNAME` | Custom domain configuration |
+
+The site includes mobile-friendly navigation, an interactive photo gallery, inquiry forms powered by Formspree, and reduced-motion support.
+
+### Run locally
+
+No package installation or build step is required. With Python 3 installed, run the following commands:
+
+```bash
+git clone https://github.com/Quinntheplanner/Quinntheplanner.github.io.git
+cd Quinntheplanner.github.io
+python3 -m http.server 8000
+```
+
+Open [http://localhost:8000](http://localhost:8000) in your browser. The inquiry forms connect to a live submission service, so avoid submitting real or test inquiries during local development unless intended.
+
+## Let's connect
+
+- **Website:** [quinnofevents.com](https://quinnofevents.com/)
+- **Email:** [qphamevents@gmail.com](mailto:qphamevents@gmail.com)
+- **Phone:** [(949) 247-1973](tel:+19492471973)
+- **Instagram:** [@quinnofevents](https://www.instagram.com/quinnofevents/)
+- **Facebook:** [Quinn of Events](https://www.facebook.com/profile.php?id=61558160802281)
+- **LinkedIn:** [Quynh Pham](https://www.linkedin.com/in/qphamevents/)
+
+---
+
+<div align="center">
+  Quinn of Events · Orange County, California
+</div>

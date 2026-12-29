@@ -207,15 +207,20 @@ a:hover { color: var(--ink); }
 .jobs .when { font-size: 16px; color: var(--pink-dark); }
 .jobs .where { color: var(--ink); font-weight: 600; margin-bottom: 12px; }
 .proof { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px 48px; margin-top: 44px; padding: 28px 32px; background: var(--pink-pale); border-radius: 12px; }
-.about .proof h3 { margin: 0 0 8px; }
-.proof p + p { margin-top: 6px; }
+.about .proof h3 { margin: 0 0 14px; font-size: 26px; }
+.proof p { font-size: 16px; line-height: 1.5; }
+.proof p + p { margin-top: 14px; }
+.proof strong, .proof a { font-size: 18px; font-weight: 600; }
+.proof strong { display: block; color: var(--ink); }
 @media (max-width: 860px) {
   .about .jobs, .proof { grid-template-columns: 1fr; }
   .about .jobs { gap: 0; margin-top: 28px; }
   .about .jobs li { border-top: 0; border-left: 2px solid var(--pink-mid); margin-left: 8px; padding: 0 0 32px 24px; }
   .about .jobs li:last-child { padding-bottom: 0; }
   .jobs li::before { left: -9px; top: 5px; }
-  .proof { padding: 24px; }
+  .proof { gap: 0; padding: 4px 24px; }
+  .proof > div { padding: 22px 0; }
+  .proof > div + div { border-top: 1px solid var(--pink-line); }
 }
 /* Clipboard with Quinn's portrait, on the homepage and her card. It's measured in em, so font-size scales all of it.
    The board, two loose sheets (::before and ::after), then the top sheet with the photo, and the clip */
