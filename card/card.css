@@ -1,0 +1,25 @@
+/* Quinn's digital business card. Colors and fonts come from ../assets/css/style.css */
+.card-page { min-height: 100vh; min-height: 100svh; display: grid; place-items: center; padding: 28px 16px; background: var(--pink); }
+.bizcard { width: 100%; max-width: 400px; padding: 30px 26px 18px; background: #fff; border-radius: 18px; box-shadow: 0 14px 44px rgba(46, 55, 64, .2); text-align: center; color: var(--slate); }
+.bizcard .face { display: flex; flex-direction: column; align-items: center; }
+.bizcard .face[hidden] { display: none; }
+.bizcard.turning { animation: turn .45s ease-in-out; }
+@keyframes turn { 50% { transform: perspective(1000px) rotateY(88deg); } }
+.clipboard { margin-top: 16px; }
+.bizcard h1 { margin: 20px 0 4px; font-size: 38px; line-height: 1.1; }
+.bizcard p { font-size: 16px; line-height: 1.5; }
+.bizcard .button { width: 100%; margin-top: 18px; }
+.ways { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; width: 100%; margin-top: 10px; }
+.ways a { display: flex; flex-direction: column; align-items: center; gap: 5px; padding: 11px 2px 9px; border-radius: 4px; background: var(--pink-pale); color: var(--ink); font-size: 12.5px; letter-spacing: -.01em; font-weight: 600; text-decoration: none; }
+.ways a:hover { background: var(--pink-line); }
+.ways svg { width: 24px; height: 24px; fill: none; stroke: var(--pink-dark); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.links { display: flex; flex-wrap: wrap; justify-content: center; gap: 0 24px; margin-top: 12px; }
+.links a { padding-block: 10px; font-weight: 600; }
+.card-logo { width: 230px; height: auto; margin: 4px 0 18px; }
+.qr { width: 100%; max-width: 320px; height: auto; }
+#back .hand { font-size: 36px; line-height: 1.1; color: var(--pink-dark); }
+.flip { width: 100%; margin-top: 10px; padding: 14px; border: 0; border-top: 1px solid var(--line); background: none; color: var(--ink); font: inherit; font-size: 16px; font-weight: 600; cursor: pointer; }
+.flip:hover { color: var(--pink-dark); }
+@media (max-width: 359px) {
+  .ways { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
